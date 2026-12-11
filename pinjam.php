@@ -82,6 +82,7 @@ $alat = mysqli_query($conn, "SELECT * FROM alat WHERE stok > 0 ORDER BY nama ASC
                             <option value="3">3 hari</option>
                             <option value="7">7 hari</option>
                             <option value ="14">14 hari</option>
+                            <option value = "21" >21 hari</option>
                         </select>
                     </div>
                 </div>
